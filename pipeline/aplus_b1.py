@@ -155,6 +155,14 @@ FAM['royal-set'] = dict(sku='HB-ROYAL-ROYAL-STR', hero=(a3('HB-ROYAL-ROYAL-STR',
       "uses": {"title": "Hotel Details", "labels": ["Striped Duvet Cover", "Plain Cotton", "Fitted Sheet", "Mattress Protector"]},
       "feat": {"type": "list", "title": "Three Set Levels", "feats": [["Basic", "Duvet cover, sheet, 2 pillowcases"], ["Plus", "Basic + insert + protector"], ["Royal", "Plus + 2 pillows"], ["Sizes", "Duvet 240x260, sheet 180x200x35"]]}}, panel=True)
 
+FAM['firecube'] = dict(sku='HB-FIRECUBE-5', hero=(a3('HB-FIRECUBE-5', 2), ['مكعبات الإشعال', 'للشوي والتخييم'], ['12 مكعب في كل علبة', 'لإشعال الفحم والحطب بسهولة']),
+  uses=('لكل جلسة نار', [(a3('HB-FIRECUBE-5', 2), 'رحلات البر'), (a3('HB-FIRECUBE-5', 3), 'المدفأة'), (a3('HB-FIRECUBE-5', 4), 'شواية الفحم'), (a3('HB-FIRECUBE-5', 5), '12 مكعب بالعلبة')]),
+  feat=(a3('HB-FIRECUBE-5', 1), 'طريقة الاستخدام', [('ضع مكعبا أو اثنين', 'تحت الفحم أو الحطب'), ('أشعل المكعبات', 'ثم أضف الوقود تدريجيا'), ('سريعة الاشتعال', 'تحفظ بعيدا عن الأطفال'), ('لا تتركها دون مراقبة', 'راقب النار دائما')]),
+  alt=['مكعبات الإشعال من HABBAA لإشعال الفحم والحطب', 'استخدامات مكعبات الإشعال من HABBAA في الرحلات والمدفأة والشوي', 'طريقة استخدام مكعبات الإشعال من HABBAA وتعليمات السلامة'],
+  en={"hero": {"head": ["BBQ Lighting Cubes", "for Grills and Camping"], "sub": ["12 cubes in every box", "to light charcoal and wood easily"]},
+      "uses": {"title": "For Every Fire", "labels": ["Desert Trips", "Fireplace", "Charcoal Grill", "12 Cubes per Box"]},
+      "feat": {"type": "list", "title": "How to Use", "feats": [["Place 1 or 2 cubes", "Under charcoal or wood"], ["Light the cubes", "Then add fuel gradually"], ["Highly flammable", "Keep away from children"], ["Never unattended", "Always watch the fire"]]}}, panel=True)
+
 BLOCK = ['جماع', 'مص', 'كس', 'لعن', 'بز', 'ثدي', 'علق', 'هور', 'جن', 'نيك', 'لسبو', 'فوهة']
 def texts(c):
     t = c['hero'][1] + c['hero'][2] + [c['uses'][0]] + [l for _, l in c['uses'][1]] + [c['feat'][1]]
