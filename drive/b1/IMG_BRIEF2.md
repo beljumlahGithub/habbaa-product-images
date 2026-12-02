@@ -1,0 +1,12 @@
+# Image brief: HABBAA batch b2 (Amazon.sa)
+
+Same quality bar, output format, tools and acceptance rules as /home/claude/habbaa-product-images/drive/b1/IMG_BRIEF.md (read it first and follow it exactly: 6 images per SKU, `<SKU>_1.jpg` main on pure white, `_2`..`_5` lifestyle scenes, `_6` detail on light grey/beige, 2000x2000 JPEG q92, saved to /home/claude/habbaa-product-images/drive/b1/ai/). Each listing is ONE unit (sold by the piece), so every image shows exactly one unit (no multi-packs, no bag of many).
+
+References (real phone photos; public URL = https://raw.githubusercontent.com/beljumlahGithub/habbaa-product-images/main/drive/b1/ref/<name>.jpg):
+- HB-B2-IDHOLDER (ref Q01-idholder): ONE vertical ID card holder: white rigid plastic sleeve with a red frame/border, clear window, with a red flat lanyard neck strap attached by a small white plastic clip at the top. The paper insert in the photo has Chinese/English field labels: do NOT show any text; show an empty clear window or a plain blank white card. Main image: the holder with its lanyard neatly looped, no bag.
+- HB-B2-SOCCERBALL (ref Q02-soccerball): ONE small soft foam ball printed like a football (pentagon pattern), about palm size. Colours in the bag vary (yellow/black, blue/black, white/black, orange/black, green/black, red/black); sold in assorted colours, so the MAIN image shows a single yellow-and-black ball; scenes may show one ball of any of those colours. Never show more than one ball in one image. Children in scenes modestly dressed, hands-only preferred.
+- HB-B2-CHOPSTICKS (ref Q03-chopsticks): ONE pair of wooden chopsticks; upper half painted cream/white with red rose flowers and green leaves, lower half plain natural wood. Out of the packaging. No Asian text or logos.
+- HB-B2-PEN (ref Q04-pen): ONE ballpoint stick pen: clear transparent hexagonal-style barrel showing a thin ink refill, dark blue cap with clip, dark blue end plug. No text on the pen. Out of the bag.
+- HB-B2-SPRAY (ref Q05-spray): ONE set of 2 empty refillable plastic bottles in pink: one with a white lotion PUMP head and one with a white fine-mist SPRAY head (as pictured on each card). Remove the retail card: NO Japanese text, no printed labels on the bottles (plain pink bottles). Main image: both bottles side by side on white.
+
+Write the report to drive/b1/ai/REPORT_b2.md. Do NOT git push, do not touch other files, do not open a browser.

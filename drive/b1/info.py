@@ -16,6 +16,11 @@ def rtext(d, right, y, s, f, fill): d.text((right - tl(d, s, f), y), s, font=f, 
 def ctext(d, cx, y, s, f, fill, rtl=True): d.text((cx - tl(d, s, f, rtl) / 2, y), s, font=f, fill=fill, **(KW if rtl else {}))
 
 PACK = {
+ 'IDHOLDER': ('حامل بطاقة واحد مع حبل رقبة أحمر', '1 ID card holder with red neck strap'),
+ 'SOCCERBALL': ('كرة فوم واحدة بلون عشوائي', '1 foam ball, assorted colour'),
+ 'CHOPSTICKS': ('زوج واحد من عيدان الأكل الخشبية', '1 pair of wooden chopsticks'),
+ 'PEN': ('قلم حبر جاف أزرق واحد', '1 blue ballpoint pen'),
+ 'SPRAY': ('عبوة بمضخة + عبوة رذاذ', '1 pump bottle + 1 mist spray bottle'),
  'BOARD': ('لوحة حروف عربية + قلم', 'Arabic letters board + marker pen'),
  'SAND': ('رمل ملون في سطل بمقبض وغطاء', 'Coloured sand in a bucket with handle and lid'),
  'WATERCOLOR12': ('12 لونا مائيا + فرشاة', '12 watercolours + 1 brush'),
@@ -30,6 +35,11 @@ PACK = {
  'BAGDISP-BONE': ('حافظة على شكل عظمة + 3 لفات أكياس', 'Bone dispenser + 3 bag rolls'),
 }
 SHORT = {
+ 'IDHOLDER': ('حامل بطاقة', 'ID Card Holder'),
+ 'SOCCERBALL': ('كرة قدم فوم', 'Soft Foam Football'),
+ 'CHOPSTICKS': ('عيدان أكل خشبية', 'Wooden Chopsticks'),
+ 'PEN': ('قلم حبر جاف', 'Ballpoint Pen'),
+ 'SPRAY': ('عبوات قابلة للتعبئة', 'Refillable Bottles'),
  'BOARD': ('لوحة الحروف العربية', 'Arabic Alphabet Board'),
  'SAND': ('رمل ملون للأطفال', 'Coloured Play Sand'),
  'WATERCOLOR12': ('ألوان مائية 12 لونا', 'Watercolour Set 12 Colours'),
@@ -101,7 +111,7 @@ if __name__ == '__main__':
     import os
     SKUS = {'HB-B1-BOARD-PNK': 'BOARD', 'HB-B1-BOARD-GRN': 'BOARD', 'HB-B1-SAND-PNK': 'SAND', 'HB-B1-SAND-GRN': 'SAND'}
     for k in P:
-        if k not in ('BOARD', 'SAND'): SKUS['HB-B1-' + k] = k
+        if k not in ('BOARD', 'SAND'): SKUS[('HB-B2-' if k in B2 else 'HB-B1-') + k] = k
     os.makedirs(f'{B}/final', exist_ok=True)
     only = sys.argv[1:]
     for sku, key in SKUS.items():
