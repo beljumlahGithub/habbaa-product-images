@@ -10,3 +10,6 @@ References (real phone photos; public URL = https://raw.githubusercontent.com/be
 - HB-B2-SPRAY (ref Q05-spray): ONE set of 2 empty refillable plastic bottles in pink: one with a white lotion PUMP head and one with a white fine-mist SPRAY head (as pictured on each card). Remove the retail card: NO Japanese text, no printed labels on the bottles (plain pink bottles). Main image: both bottles side by side on white.
 
 Write the report to drive/b1/ai/REPORT_b2.md. Do NOT git push, do not touch other files, do not open a browser.
+
+## Added later
+- HB-B2-JAR (ref Q06-jar): ONE empty round plastic jar with a black screw lid. Jar bodies come in pastel colours (cream/beige, light pink, light blue, light mauve); the owner confirmed they are EMPTY inside. The coloured square on the lid is a removable sticker: do NOT show it (plain black lid). The side has a small grey label: do NOT show it (plain body, no text). Sold by the piece in assorted colours: MAIN image shows a single light pink jar with black lid; scenes show one jar each (any of the 4 colours), e.g. bathroom shelf with cream inside? NO — never show it filled with a named product; show it closed, or open and empty, in bathroom/vanity/travel/desk storage settings.
