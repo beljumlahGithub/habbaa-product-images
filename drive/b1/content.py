@@ -248,7 +248,7 @@ put('BAGDISP-BONE',
 )
 
 # ---- batch b2 (sold by the piece) ----
-B2 = ('IDHOLDER', 'SOCCERBALL', 'CHOPSTICKS', 'PEN', 'SPRAY')
+B2 = ('IDHOLDER', 'SOCCERBALL', 'CHOPSTICKS', 'PEN', 'SPRAY', 'JAR')
 
 put('IDHOLDER',
     price=16.49,
@@ -338,4 +338,22 @@ put('SPRAY',
           'سهلة الاستخدام: اضغط المضخة للوشن، واضغط البخاخ لرذاذ خفيف.'],
     en_kw='spray bottle pump bottle refillable bottle travel bottle mist spray bottle lotion bottle toner bottle empty bottle small bottle',
     ar_kw='عبوة رش بخاخ فارغ عبوة مضخة عبوات سفر بخاخ رذاذ عبوة لوشن عبوة فارغة بخاخ شعر عبوات صغيرة',
+)
+
+put('JAR',
+    price=34.99,
+    en_title='HABBAA Empty Plastic Jars with Black Screw Lids, 12 Pieces in 4 Pastel Colours, Refillable Round Containers for Creams, Beads and Small Items',
+    ar_title='HABBAA برطمانات بلاستيك فارغة بغطاء أسود يلف، 12 قطعة بأربعة ألوان هادئة، علب دائرية قابلة لإعادة التعبئة للكريمات والخرز والأغراض الصغيرة',
+    en_b=['12 Jars: Twelve empty round plastic jars, 3 in each of 4 colours.',
+          'Pastel Colours: Cream, light pink, light blue and light mauve.',
+          'Black Screw Lids: Each jar closes with a black screw-on lid.',
+          'Empty and Refillable: Fill them with your own cream, scrub, beads or small items.',
+          'For Home and Travel: Organise the bathroom shelf, vanity, desk or toiletry bag.'],
+    ar_b=['12 برطمان: اثنا عشر برطمانا بلاستيكيا دائريا فارغا، 3 من كل لون من 4 ألوان.',
+          'ألوان هادئة: كريمي ووردي فاتح وأزرق فاتح وبنفسجي فاتح.',
+          'أغطية سوداء تلف: كل برطمان يقفل بغطاء أسود يلف عليه.',
+          'فارغة وقابلة لإعادة التعبئة: املأها بالكريم أو السكراب أو الخرز أو الأغراض الصغيرة.',
+          'للبيت والسفر: لترتيب رف الحمام والتسريحة والمكتب وشنطة السفر.'],
+    en_kw='empty jars plastic jars cosmetic jars cream jars containers with lids refillable jars travel jars small jars storage jars',
+    ar_kw='برطمانات فارغة علب كريم فارغة برطمان بلاستيك علب صغيرة بغطاء علب سفر علب تخزين برطمانات ملونة علب كريمات',
 )

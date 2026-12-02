@@ -16,6 +16,7 @@ def rtext(d, right, y, s, f, fill): d.text((right - tl(d, s, f), y), s, font=f, 
 def ctext(d, cx, y, s, f, fill, rtl=True): d.text((cx - tl(d, s, f, rtl) / 2, y), s, font=f, fill=fill, **(KW if rtl else {}))
 
 PACK = {
+ 'JAR': ('12 برطمانا فارغا بأغطية سوداء: 3 من كل لون', '12 empty jars with black lids: 3 of each colour'),
  'IDHOLDER': ('حامل بطاقة واحد مع حبل رقبة أحمر', '1 ID card holder with red neck strap'),
  'SOCCERBALL': ('كرة فوم واحدة بلون عشوائي', '1 foam ball, assorted colour'),
  'CHOPSTICKS': ('زوج واحد من عيدان الأكل الخشبية', '1 pair of wooden chopsticks'),
@@ -35,6 +36,7 @@ PACK = {
  'BAGDISP-BONE': ('حافظة على شكل عظمة + 3 لفات أكياس', 'Bone dispenser + 3 bag rolls'),
 }
 SHORT = {
+ 'JAR': ('برطمانات فارغة', 'Empty Plastic Jars'),
  'IDHOLDER': ('حامل بطاقة', 'ID Card Holder'),
  'SOCCERBALL': ('كرة قدم فوم', 'Soft Foam Football'),
  'CHOPSTICKS': ('عيدان أكل خشبية', 'Wooden Chopsticks'),
