@@ -7,9 +7,9 @@ g=lambda s,n: f'{A}HB-D12-{s}_{n}.jpg'
 def F(sku_hero, hero_ar, sub_ar, uses_title, tiles, feat_sku, feat_title, feats, alt, en):
     return dict(hero=(g(sku_hero,2),hero_ar,sub_ar), uses=(uses_title,[(g(s,n),l) for s,n,l in tiles]), feat=(g(feat_sku,1),feat_title,feats), alt=alt, en=en, panel=True)
 FAM={}
-FAM['d12-cutters']=F('CUTTER18-12',['قطاعات ورق','12 قطعة بالعبوة'],['شفرة تتجدد بفصل جزء منها','مقاس صغير 9 مم وكبير 18 مم'],
+FAM['d12-cuttersB']=F('CUTTER18-12',['قطاعات ورق','12 قطعة بالعبوة'],['حافة جديدة بسهولة','مقاس صغير 9 مم وكبير 18 مم'],
   'لكل مهمة قص',[('CUTTER18-12',3,'فتح الكراتين'),('CUTTER9-12',3,'أعمال يدوية'),('CUTTER9-12',4,'على المكتب'),('CUTTER18-12',4,'في المستودع')],
-  'CUTTER18-12','قطاعات HABBAA',[('12 قطاعة','ألوان متنوعة في كل عبوة'),('شفرة بمنزلق','تتقدم وترجع بسهولة'),('حافة جديدة','بفصل جزء من الشفرة'),('مقاسان','9 مم و18 مم')],
+  'CUTTER18-12','قطاعات HABBAA',[('12 قطاعة','ألوان متنوعة في كل عبوة'),('منزلق سهل','يتقدم ويرجع بسهولة'),('حافة جديدة','بفصل جزء صغير'),('مقاسان','9 مم و18 مم')],
   ['قطاعات ورق HABBAA لفتح الكراتين','استخدامات قطاعات HABBAA في البيت والمكتب','مميزات قطاعات HABBAA 12 قطعة'],
   {"hero":{"head":["Utility Knives","12 per Pack"],"sub":["Snap off a segment for a fresh edge","small 9 mm and large 18 mm"]},"uses":{"title":"For Every Cutting Job","labels":["Opening Cartons","Crafts","At the Office","In the Warehouse"]},
    "feat":{"type":"list","title":"HABBAA Utility Knives","feats":[["12 Knives","Assorted colours in every pack"],["Slider Blade","Slides out and back easily"],["Fresh Edge","Snap off a segment"],["Two Sizes","9 mm and 18 mm"]]}})
