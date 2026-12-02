@@ -16,12 +16,12 @@ for t,v in TIERS.items():
   for s,w in STY.items():
     k=f'HB-ROYAL-{t}-{s}'
     ar_b=[f'محتويات الطقم ({v["n"]} قطع): {v["ar_c"]}.',
-          f'كيس اللحاف: 240×260 سم، 260 غرزة، باللون الأبيض {w["ard"]}.',
+          f'قطن 100%: كيس لحاف 240×260 سم، 260 غرزة، باللون الأبيض {w["ard"]}.',
           'الشرشف بمطاط: 180×200 سم بجيب عمقه 35 سم يثبت على المرتبة.',
           'أكياس المخدات: 58×86 سم مع طية 15 سم تخفي المخدة.',
           'لسرير كينج: يناسب مرتبة 180×200 سم بطابع الفنادق الأبيض الأنيق.']
     en_b=[f'Set Contents ({v["n"]} pieces): {v["en_c"]}.',
-          f'Duvet Cover: 240x260 cm, 260 thread count, white {w["end"]}.',
+          f'100% Cotton: Duvet cover 240x260 cm, 260 thread count, white {w["end"]}.',
           'Fitted Sheet: 180x200 cm with a 35 cm deep elastic pocket.',
           'Pillowcases: 58x86 cm with a 15 cm envelope flap.',
           'For King Beds: Fits 180x200 cm mattresses, classic white hotel style.']
@@ -29,8 +29,8 @@ for t,v in TIERS.items():
       ar_b[4]='واقي المرتبة: 180×200 سم باللون الأبيض، لسرير كينج 180×200 سم.'
       en_b[4]='Mattress Protector: 180x200 cm, white; for king beds 180x200 cm.'
     P[k]=dict(price=v['price'],fba=v['fba'],n=v['n'],tier_ar=v['ar'],tier_en=v['en'],col_ar=w['ar'],col_en=w['en'],
-      ar_title=f'HABBAA الطقم الملكي مفارش فندقية بيضاء لسرير كينج 180×200، {v["ar"]} {v["n"]} قطع، كيس لحاف {w["ard"]} 240×260 وشرشف بمطاط وأكياس مخدات',
-      en_title=f'HABBAA Royal Hotel Bedding Set for King Bed 180x200, {v["en"]} {v["n"]} Pieces, White {w["end"].title()} Duvet Cover 240x260, Fitted Sheet and Pillowcases',
+      ar_title=f'HABBAA الطقم الملكي مفارش فندقية قطن 100% بيضاء لسرير كينج 180×200، {v["ar"]} {v["n"]} قطع، كيس لحاف {w["ard"]} 240×260 وشرشف بمطاط وأكياس مخدات',
+      en_title=f'HABBAA Royal 100% Cotton Hotel Bedding Set for King Bed 180x200, {v["en"]} {v["n"]} Pieces, White {w["end"].title()} Duvet Cover 240x260, Fitted Sheet and Pillowcases',
       ar_b=ar_b,en_b=en_b,
       ar_kw='طقم مفارش فندقي طقم لحاف كينج مفارش بيضاء شرشف بمطاط كيس لحاف كيس مخدة بياضات فندقية مفرش سرير كينج',
       en_kw='hotel bedding set king duvet cover set white bedding fitted sheet king pillowcases hotel sheets bed linen set')
