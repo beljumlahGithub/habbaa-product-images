@@ -415,7 +415,7 @@ d('HB-D12-TOILETBRUSH', 'TOILET_BRUSH', 49.99,
   ('فرشاة حمام + حامل', 'Toilet brush + holder'), ('فرشاة الحمام', 'Toilet Brush'), color='أبيض', dims=(42,12,12), wt=0.4)
 
 d('HB-D12-PLUNGER', 'PLUNGER', 34.99,
-  'HABBAA مكبس مطاط أحمر بمقبض لكرسي الحمام والمغسلة، أداة تسليك يدوية للحمام والمطبخ',
+  'HABBAA أداة تسليك يدوية حمراء بمقبض طويل، للحمام والمطبخ',
   'HABBAA Rubber Plunger Red with Handle for Toilet and Sink',
   ['كوب مطاط: يضغط ويشفط لفتح الانسداد.',
    'مقبض أحمر: مقبض متين بطرف أسود.',
