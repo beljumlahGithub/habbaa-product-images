@@ -146,6 +146,15 @@ FAM.update({
      "feat": {"type": "list", "title": "Plastic Jars", "feats": [["12 Jars", "3 of each colour"], ["Pastel Colours", "Cream, pink, blue, mauve"], ["Black Lids", "Screw on to close"], ["Empty", "Refillable"]]}}),
 })
 
+a3 = lambda sku, n: f'{A}{sku}_{n}.jpg'
+FAM['royal-set'] = dict(sku='HB-ROYAL-ROYAL-STR', hero=(a3('HB-ROYAL-ROYAL-STR', 2), ['الطقم الملكي', 'مفارش فندقية'], ['قطن 100% أبيض سادة أو مقلم', 'لسرير كينج 180×200 سم']),
+  uses=('تفاصيل بطابع الفنادق', [(a3('HB-ROYAL-ROYAL-STR', 3), 'كيس لحاف مقلم'), (a3('HB-ROYAL-ROYAL-PLN', 3), 'قطن سادة'), (a3('HB-ROYAL-ROYAL-PLN', 4), 'شرشف بمطاط'), (a3('HB-ROYAL-ROYAL-PLN', 5), 'واقي مرتبة')]),
+  feat=(a3('HB-ROYAL-ROYAL-STR', 1), 'ثلاثة مستويات', [('الأساسي', 'كيس لحاف وشرشف و2 كيس مخدة'), ('الوسط', 'الأساسي مع حشوة وواقي مرتبة'), ('الملكي', 'الوسط مع 2 مخدة'), ('المقاسات', 'لحاف 240×260 وشرشف 180×200×35')]),
+  alt=['الطقم الملكي من HABBAA مفارش فندقية قطن 100% لسرير كينج', 'تفاصيل الطقم الملكي من HABBAA: كيس لحاف وشرشف بمطاط وواقي مرتبة', 'مستويات الطقم الملكي من HABBAA: أساسي ووسط وملكي'],
+  en={"hero": {"head": ["Royal Bedding Set", "Hotel Style"], "sub": ["100% cotton, plain or satin stripe white", "for king beds 180x200 cm"]},
+      "uses": {"title": "Hotel Details", "labels": ["Striped Duvet Cover", "Plain Cotton", "Fitted Sheet", "Mattress Protector"]},
+      "feat": {"type": "list", "title": "Three Set Levels", "feats": [["Basic", "Duvet cover, sheet, 2 pillowcases"], ["Plus", "Basic + insert + protector"], ["Royal", "Plus + 2 pillows"], ["Sizes", "Duvet 240x260, sheet 180x200x35"]]}}, panel=True)
+
 BLOCK = ['جماع', 'مص', 'كس', 'لعن', 'بز', 'ثدي', 'علق', 'هور', 'جن', 'نيك', 'لسبو', 'فوهة']
 def texts(c):
     t = c['hero'][1] + c['hero'][2] + [c['uses'][0]] + [l for _, l in c['uses'][1]] + [c['feat'][1]]
