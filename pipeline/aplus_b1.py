@@ -130,6 +130,20 @@ FAM.update({
     {"hero": {"head": ["Blue Ballpoint Pen", "Clear Barrel"], "sub": ["Clear body with a blue cap and clip", "for school, office and home"]},
      "uses": {"title": "For Everyday Writing", "labels": ["At Home", "At the Office", "In the Pocket", "At School"]},
      "feat": {"type": "list", "title": "Ballpoint Pen", "feats": [["Blue Ink", "For everyday writing"], ["Clear Barrel", "Shows the ink level"], ["Cap with Clip", "Protects the tip"], ["Single Piece", "1 pen"]]}}),
+ 'b2-spray': fam2('SPRAY', (['عبوات قابلة للتعبئة', 'مضخة ورذاذ'], ['عبوة بمضخة وعبوة رذاذ باللون الوردي', 'للوشن والتونر وماء الشعر']),
+    ('عبوتين لكل استخدام', [(2, 'على التسريحة'), (3, 'في شنطة السفر'), (4, 'رذاذ للنباتات'), (5, 'مضخة للوشن')]),
+    ('عبوات وردية', [('عبوتان', 'مضخة ورذاذ'), ('قابلة للتعبئة', 'عبوات فارغة'), ('رأس أبيض', 'مضخة وبخاخ'), ('السعة', 'من 150 إلى 250 مل تقريبا')]),
+    ['عبوتا HABBAA الورديتان بمضخة ورذاذ', 'استخدامات عبوات HABBAA القابلة للتعبئة', 'مميزات عبوات HABBAA بمضخة ورذاذ'],
+    {"hero": {"head": ["Refillable Bottles", "Pump and Mist"], "sub": ["One pump bottle and one mist bottle in pink", "for lotion, toner and hair water"]},
+     "uses": {"title": "Two Bottles, Many Uses", "labels": ["On the Vanity", "In the Travel Bag", "Mist for Plants", "Pump for Lotion"]},
+     "feat": {"type": "list", "title": "Pink Bottles", "feats": [["2 Bottles", "Pump and mist"], ["Refillable", "Empty bottles"], ["White Heads", "Pump and sprayer"], ["Capacity", "About 150 to 250 ml"]]}}),
+ 'b2-jar': fam2('JAR', (['برطمانات فارغة', '12 قطعة'], ['برطمانات بلاستيك بأغطية سوداء', 'بأربعة ألوان هادئة، 3 من كل لون']),
+    ('ترتيب أسهل لأغراضك', [(2, 'رف الحمام'), (3, 'على التسريحة'), (4, 'شنطة السفر'), (5, 'على المكتب')]),
+    ('برطمانات بلاستيك', [('12 برطمان', '3 من كل لون'), ('ألوان هادئة', 'كريمي ووردي وأزرق وبنفسجي'), ('أغطية سوداء', 'تلف وتقفل'), ('فارغة', 'قابلة لإعادة التعبئة')]),
+    ['برطمانات HABBAA الفارغة 12 قطعة بأغطية سوداء', 'استخدامات برطمانات HABBAA في البيت والسفر', 'مميزات برطمانات HABBAA الملونة'],
+    {"hero": {"head": ["Empty Plastic Jars", "12 Pieces"], "sub": ["Plastic jars with black lids", "in four pastel colours, 3 of each"]},
+     "uses": {"title": "Easier Organising", "labels": ["Bathroom Shelf", "On the Vanity", "Travel Bag", "On the Desk"]},
+     "feat": {"type": "list", "title": "Plastic Jars", "feats": [["12 Jars", "3 of each colour"], ["Pastel Colours", "Cream, pink, blue, mauve"], ["Black Lids", "Screw on to close"], ["Empty", "Refillable"]]}}),
 })
 
 BLOCK = ['جماع', 'مص', 'كس', 'لعن', 'بز', 'ثدي', 'علق', 'هور', 'جن', 'نيك', 'لسبو', 'فوهة']
