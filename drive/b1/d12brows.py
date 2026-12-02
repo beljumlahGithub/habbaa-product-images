@@ -52,6 +52,20 @@ for sku,v in D.items():
         r.update({'fabric_type':'فينيل','style':'معطف بانشو','department':'للأطفال من الجنسين' if kid else 'للكبار من الجنسين','target_gender':'للجنسين',
           'age_range_description':'طفل' if kid else 'بالغ','apparel_size#1.size':'مقاس واحد','apparel_size#1.size_class':'Alpha','apparel_size#1.size_system':'UAE/KSA',
           'apparel_size#1.body_type':'منتظم','apparel_size#1.height_type':'منتظم','weave_type':'مستو','closure#1.type':'سحب','outer#1.material':'فينيل'})
+    if pt in ('WHISK_UTENSIL','FORK','DRINKING_STRAW','BAKING_PAPER'): r['care_instructions']='غسيل يدوي'
+    if pt=='DRINKING_CUP':
+        r['care_instructions']='غسيل يدوي فقط'; r['capacity']=100; r['capacity#1.unit']='مليلترات'
+    if pt in ('DRINKING_CUP','CAKE_TOPPER'): setdims('item_width_height',('width','height'),(W,L))
+    if pt=='DISHWARE_PLATE':
+        r['pattern']='سادة'; r['is_fragile']='لا'; r['number_of_sets']=1; setdims('item_length_width_thickness',('length','width','thickness'),(L,W,H))
+    if pt=='CAKE_TOPPER':
+        r.update({'target_audience_keyword':'للكبار من الجنسين','occasion_type':'التخرج','contains_food_or_beverage':'لا','warranty_description':'لا يوجد ضمان',
+                  'safety_warning':'للزينة فقط، لا يؤكل','eu_toys_safety_directive_age_warning':'لا يوجد تحذير ينطبق','eu_toys_safety_directive_warning':'لا يوجد تحذير ينطبق'})
+    if pt in ('SCREWDRIVER','HOME_FURNITURE_AND_DECOR'):
+        r['power_plug_type']='بدون قابس'; r['accepted_voltage_frequency']='من 220 إلى 240 فولت و60 هرتز'
+    if pt=='SCREWDRIVER': r['head#1.style']='فيليبس'
+    if pt=='HOME_FURNITURE_AND_DECOR': r['is_assembly_required']='لا'
+    if pt=='TOWEL': r['fabric_type']='مايكروفايبر'; setdims('item_length_width',('length','width'),(L,W))
     rows.append(r)
 OLD={'UTILITY_KNIFE','CUTTING_BOARD','BLADED_FOOD_PEELER','FOOD_GRATER','FOOD_STRAINER','SPOON','SKEWER','BAKING_PAN','SOAP_DISH','TOILET_SEAT','CLEANING_BRUSH','BATHING_SPONGE','PICTURE_FRAME','BOOK_DOCUMENT_STAND','COAT','CANDLE','KITCHEN_KNIFE','SCISSORS'}
 json.dump([r for r in rows if r['product_type'] in OLD],open('d12b_old.json','w'),ensure_ascii=False)
