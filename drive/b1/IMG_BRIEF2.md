@@ -13,3 +13,13 @@ Write the report to drive/b1/ai/REPORT_b2.md. Do NOT git push, do not touch othe
 
 ## Added later
 - HB-B2-JAR (ref Q06-jar): ONE empty round plastic jar with a black screw lid. Jar bodies come in pastel colours (cream/beige, light pink, light blue, light mauve); the owner confirmed they are EMPTY inside. The coloured square on the lid is a removable sticker: do NOT show it (plain black lid). The side has a small grey label: do NOT show it (plain body, no text). Sold by the piece in assorted colours: MAIN image shows a single light pink jar with black lid; scenes show one jar each (any of the 4 colours), e.g. bathroom shelf with cream inside? NO — never show it filled with a named product; show it closed, or open and empty, in bathroom/vanity/travel/desk storage settings.
+
+## Fire lighting cubes multipacks (added later)
+Reference: ref/Q07-firecubes.jpg (owner's phone photo). Product: a blue cardboard box (about 15 x 9 x 2.5 cm, landscape) of "12 Barbecue Lighting Cubes" (white solid fuel cubes inside), printed with an orange/red flame over a white cube, Arabic text "مكعبات الإشعال", small grill and fireplace icons, a red "highly flammable" pictogram. The box art carries a third-party mark "HMD": the owner sells this box as-is.
+SKUs (each = N identical boxes, same box art as the real photo):
+- HB-FIRECUBE-3: 3 boxes (36 cubes).  HB-FIRECUBE-5: 5 boxes (60 cubes).
+Method (mandatory, AI must NOT redraw the box art because it garbles text): perspective-correct the top box from the real photo into a flat front-facing rectangle with PIL/OpenCV (cv2.getPerspectiveTransform), and clean ONLY the white FNSKU barcode sticker at the bottom right (Magnific edit/inpaint restricted to that area, or rebuild that corner by cloning the surrounding blue; it's acceptable to leave a plain blue area there). Keep everything else pixel-faithful. Then composite:
+- _1 MAIN on pure white: exactly N boxes neatly fanned/stacked so every box is visible, soft shadow, no text overlay.
+- _2.._4 scenes: generate EMPTY backgrounds with AI (outdoor charcoal BBQ grill in a Saudi desert camp at dusk; a stone fireplace / outdoor fire pit with firewood; a camping table with charcoal bag), then paste the real box cut-out(s) realistically. Optionally show plain white cubes (simple white rectangular blocks, no text) placed under charcoal. No people except hands; no alcohol; no other brands.
+- _5 detail: the flat box front large on light beige, plus a few plain white cubes beside it.
+Do these for both SKUs (scenes can be shared, but box count in MAIN must match). Save as drive/b1/ai/HB-FIRECUBE-3_1..5.jpg and HB-FIRECUBE-5_1..5.jpg (2000x2000 q92). The coordinator makes _6.._8 infographics.
