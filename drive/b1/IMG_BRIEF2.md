@@ -23,3 +23,16 @@ Method (mandatory, AI must NOT redraw the box art because it garbles text): pers
 - _2.._4 scenes: generate EMPTY backgrounds with AI (outdoor charcoal BBQ grill in a Saudi desert camp at dusk; a stone fireplace / outdoor fire pit with firewood; a camping table with charcoal bag), then paste the real box cut-out(s) realistically. Optionally show plain white cubes (simple white rectangular blocks, no text) placed under charcoal. No people except hands; no alcohol; no other brands.
 - _5 detail: the flat box front large on light beige, plus a few plain white cubes beside it.
 Do these for both SKUs (scenes can be shared, but box count in MAIN must match). Save as drive/b1/ai/HB-FIRECUBE-3_1..5.jpg and HB-FIRECUBE-5_1..5.jpg (2000x2000 q92). The coordinator makes _6.._8 infographics.
+
+## Hotel bedding set (added later) — SKU HB-BEDSET-HOTEL
+References: drive/b1/ref/bed/R01..R04.jpg are a supplier's promo screenshots (they carry the supplier's AGM logo, prices and Arabic ad text: NEVER reproduce any of that; use them only to see the fabric look). Fabric look: bright white hotel cotton-type percale; the "striped" items have the classic white-on-white satin stripe (about 1 cm stripes, tone-on-tone, as on the duvet in R04); the "plain" item is smooth plain white.
+Set contents (exactly these 5 pieces, all white):
+ 1 striped duvet cover (white satin stripe), 1 plain white bed sheet, 2 striped pillowcases (white satin stripe), 1 white waterproof mattress protector (quilted-look or smooth white top with fitted elastic skirt).
+Images (2000x2000 q92, save to drive/b1/ai/HB-BEDSET-HOTEL_<n>.jpg):
+ _1 MAIN pure white background: the 5 pieces neatly folded and stacked/arranged so all 5 are visible and countable (striped duvet cover, plain sheet, 2 striped pillowcases, protector), no bed, no extra pillows/inserts, no text.
+ _2 a made bed in a modern Saudi bedroom/hotel room: striped duvet cover on a duvet, plain sheet, 2 striped pillowcases on pillows (pillows/duvet insert are props, keep scene tidy, exactly 2 pillows).
+ _3 close-up of the satin stripe texture on the duvet cover and pillowcase.
+ _4 mattress protector fitted on a mattress (corner view showing elastic skirt); a few water droplets beading on top to show it is water-resistant (no text).
+ _5 folded set on a bench at the foot of a bed / in a linen cupboard.
+ _6 detail: pillowcase envelope opening and plain sheet hem, light grey background.
+No people (or hands only), no logos/text, no rainbow motifs. Keep everything consistently pure white. Write nothing else; no git push.
