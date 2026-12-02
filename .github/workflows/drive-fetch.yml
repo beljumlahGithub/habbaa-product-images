@@ -10,6 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: pip install pillow
       - run: |
           for d in drive/*/; do
             [ -f "$d/ids.txt" ] || continue
@@ -21,7 +22,7 @@ jobs:
               [ -f "$out" ] && continue
               curl -sSfL "https://drive.usercontent.google.com/download?id=$id&export=download&confirm=t" -o /tmp/x.jpg || { echo "fail $id"; continue; }
               file /tmp/x.jpg
-              convert /tmp/x.jpg -auto-orient -resize '2000x2000>' -quality 88 "$out" || echo "conv fail $id"
+              python3 -c "import sys;from PIL import Image,ImageOps;im=ImageOps.exif_transpose(Image.open('/tmp/x.jpg')).convert('RGB');im.thumbnail((2000,2000));im.save(sys.argv[1],quality=88)" "$out" || echo "conv fail $id"
             done < "$d/ids.txt"
             ls -la "$d/src"
           done
