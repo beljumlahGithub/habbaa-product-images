@@ -97,6 +97,41 @@ FAM = {
      "feat": {"type": "list", "title": "Bag Dispenser", "feats": [["3 Bag Rolls", "Included with the dispenser"], ["Clip and Strap", "For bags and strollers"], ["Easy Pull", "One bag at a time"], ["Refillable", "Load a new roll when empty"]]}}),
 }
 
+a2 = lambda sku, n: f'{A}HB-B2-{sku}_{n}.jpg'
+def fam2(sku, hero, uses, feat, alt, en, hero_n=2, panel=True):
+    return dict(sku=sku, hero=(a2(sku, hero_n), hero[0], hero[1]), uses=(uses[0], [(a2(sku, n), l) for n, l in uses[1]]),
+                feat=(a2(sku, 1), feat[0], feat[1]), alt=alt, en=en, panel=panel)
+FAM.update({
+ 'b2-idholder': fam2('IDHOLDER', (['حامل بطاقة', 'مع حبل رقبة'], ['حامل عمودي بإطار أحمر ونافذة شفافة', 'لبطاقة الموظف والطالب والزائر']),
+    ('بطاقتك دايم ظاهرة', [(2, 'على المكتب'), (3, 'على الكرسي'), (4, 'حول الرقبة'), (5, 'في الفعاليات')]),
+    ('حامل بطاقة عمودي', [('نافذة شفافة', 'البطاقة واضحة وسهلة الإبراز'), ('حبل رقبة أحمر', 'مثبت بمشبك أبيض'), ('إطار أحمر', 'حامل بلاستيك أبيض'), ('قطعة واحدة', 'حامل واحد مع حبله')]),
+    ['حامل بطاقة HABBAA العمودي مع حبل رقبة أحمر', 'استخدامات حامل بطاقة HABBAA في العمل والمدرسة', 'مميزات حامل بطاقة HABBAA بنافذة شفافة'],
+    {"hero": {"head": ["ID Card Holder", "with Neck Strap"], "sub": ["Vertical holder with red frame and clear window", "for employee, student and visitor cards"]},
+     "uses": {"title": "Your Card Always on Show", "labels": ["At the Desk", "On the Chair", "Around the Neck", "At Events"]},
+     "feat": {"type": "list", "title": "Vertical Card Holder", "feats": [["Clear Window", "Card easy to see and show"], ["Red Neck Strap", "Attached with a white clip"], ["Red Frame", "White plastic holder"], ["Single Piece", "1 holder with its strap"]]}}),
+ 'b2-soccerball': fam2('SOCCERBALL', (['كرة قدم فوم', 'ناعمة للأطفال'], ['كرة خفيفة بنقشة كرة القدم', 'بحجم كف اليد للعب داخل البيت']),
+    ('لعب آمن داخل البيت', [(2, 'في الصالة'), (3, 'في الحديقة'), (4, 'غرفة الأطفال'), (5, 'وقت اللعب')]),
+    ('كرة قدم فوم', [('خامة ناعمة', 'فوم خفيف'), ('بحجم الكف', 'تناسب يد الطفل'), ('نقشة كرة القدم', 'بألوان متنوعة'), ('قطعة واحدة', 'لون عشوائي')]),
+    ['كرة قدم فوم ناعمة من HABBAA', 'استخدامات كرة HABBAA الفوم داخل البيت', 'مميزات كرة HABBAA الفوم بنقشة كرة القدم'],
+    {"hero": {"head": ["Soft Foam Football", "for Kids"], "sub": ["A light ball with a football print", "palm size for indoor play"]},
+     "uses": {"title": "Soft Play Indoors", "labels": ["Living Room", "In the Garden", "Kids Room", "Play Time"]},
+     "feat": {"type": "list", "title": "Foam Football", "feats": [["Soft Material", "Light foam"], ["Palm Size", "Fits small hands"], ["Football Print", "Assorted colours"], ["Single Piece", "Random colour"]]}}),
+ 'b2-chopsticks': fam2('CHOPSTICKS', (['عيدان أكل خشبية', 'بنقشة الورود'], ['زوج واحد بورود حمراء وأوراق خضراء', 'للأرز والنودلز والسوشي']),
+    ('سفرة بلمسة جميلة', [(2, 'مع النودلز'), (3, 'مع الأرز'), (4, 'مع السوشي'), (5, 'وقت الطبخ')]),
+    ('عيدان أكل خشبية', [('زوج واحد', 'عودان خشب'), ('نقشة ورود', 'حمراء بأوراق خضراء'), ('أطراف خشبية', 'خشب طبيعي'), ('لإعادة الاستخدام', 'تغسل باليد')]),
+    ['عيدان أكل خشبية من HABBAA بنقشة ورود حمراء', 'استخدامات عيدان HABBAA مع الأكلات الآسيوية', 'مميزات عيدان HABBAA الخشبية'],
+    {"hero": {"head": ["Wooden Chopsticks", "with Rose Print"], "sub": ["One pair with red roses and green leaves", "for rice, noodles and sushi"]},
+     "uses": {"title": "A Pretty Touch at the Table", "labels": ["With Noodles", "With Rice", "With Sushi", "While Cooking"]},
+     "feat": {"type": "list", "title": "Wooden Chopsticks", "feats": [["One Pair", "Two wooden sticks"], ["Rose Print", "Red roses, green leaves"], ["Wooden Tips", "Natural wood"], ["Reusable", "Wash by hand"]]}}),
+ 'b2-pen': fam2('PEN', (['قلم حبر جاف', 'أزرق'], ['جسم شفاف وغطاء أزرق بمشبك', 'للمدرسة والمكتب والبيت']),
+    ('للكتابة كل يوم', [(2, 'في البيت'), (3, 'في المكتب'), (4, 'في الجيب'), (5, 'في المدرسة')]),
+    ('قلم حبر جاف', [('حبر أزرق', 'للكتابة اليومية'), ('جسم شفاف', 'يوضح كمية الحبر'), ('غطاء بمشبك', 'يحمي رأس القلم'), ('قطعة واحدة', 'قلم واحد')]),
+    ['قلم حبر جاف أزرق من HABBAA بجسم شفاف', 'استخدامات قلم HABBAA في المدرسة والمكتب', 'مميزات قلم HABBAA الأزرق'],
+    {"hero": {"head": ["Blue Ballpoint Pen", "Clear Barrel"], "sub": ["Clear body with a blue cap and clip", "for school, office and home"]},
+     "uses": {"title": "For Everyday Writing", "labels": ["At Home", "At the Office", "In the Pocket", "At School"]},
+     "feat": {"type": "list", "title": "Ballpoint Pen", "feats": [["Blue Ink", "For everyday writing"], ["Clear Barrel", "Shows the ink level"], ["Cap with Clip", "Protects the tip"], ["Single Piece", "1 pen"]]}}),
+})
+
 BLOCK = ['جماع', 'مص', 'كس', 'لعن', 'بز', 'ثدي', 'علق', 'هور', 'جن', 'نيك', 'لسبو', 'فوهة']
 def texts(c):
     t = c['hero'][1] + c['hero'][2] + [c['uses'][0]] + [l for _, l in c['uses'][1]] + [c['feat'][1]]
