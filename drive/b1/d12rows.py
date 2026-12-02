@@ -34,6 +34,26 @@ for sku,v in D.items():
     for pre,dd in (('item_package_dimensions',(L+1,W+1,H+1)),('item_dimensions',(L,W,H))):
         for ax,val in zip(('length','width','height'),dd):
             r[f'{pre}#1.{ax}.value']=val; r[f'{pre}#1.{ax}.unit']='سنتيمترات'
+    CM='سنتيمترات'
+    def setdims(pre,axes,vals):
+        for ax,val in zip(axes,vals): r[f'{pre}#1.{ax}.value']=val; r[f'{pre}#1.{ax}.unit']=CM
+    r['number_of_boxes']=1
+    if pt in ('CUTTING_BOARD','KITCHEN_KNIFE','BLADED_FOOD_PEELER','FOOD_GRATER','FOOD_STRAINER','SPOON','BAKING_PAN','COAT'): r['care_instructions']='غسيل يدوي فقط'
+    if pt=='UTILITY_KNIFE': r['power_source_type']='hand_powered'
+    if pt=='CUTTING_BOARD': setdims('item_length_width_thickness',('length','width','thickness'),(L,W,H))
+    if pt=='KITCHEN_KNIFE': r['item_length']=L; r['item_length#1.unit']=CM
+    if pt in ('FOOD_STRAINER','CLEANING_BRUSH'): setdims('item_length_width_height',('length','width','height'),(L,W,H))
+    if pt in ('SPOON','CANDLE'): r['power_plug_type']='بدون قابس'
+    if pt=='CANDLE': r['accepted_voltage_frequency']='من 220 إلى 240 فولت و60 هرتز'; setdims('item_width_height',('width','height'),(W,L))
+    if pt in ('BAKING_PAN','BOOK_DOCUMENT_STAND'): setdims('item_depth_width_height',('depth','width','height'),(W,L,H))
+    if pt in ('SOAP_DISH','TOILET_SEAT','PICTURE_FRAME'): setdims('item_length_width',('length','width'),(L,W))
+    if pt=='SOAP_DISH': r['fabric_type']='بلاستيك'
+    if pt=='BOOK_DOCUMENT_STAND': r['warranty_description']='لا يوجد ضمان'
+    if pt=='COAT':
+        kid='KID' in sku
+        r.update({'fabric_type':'فينيل','style':'معطف بانشو','department':'للأطفال من الجنسين' if kid else 'للكبار من الجنسين','target_gender':'للجنسين',
+          'age_range_description':'طفل' if kid else 'بالغ','apparel_size#1.size':'مقاس واحد','apparel_size#1.size_class':'Alpha','apparel_size#1.size_system':'UAE/KSA',
+          'apparel_size#1.body_type':'منتظم','apparel_size#1.height_type':'منتظم','weave_type':'مستو','closure#1.type':'سحب','outer#1.material':'فينيل'})
     rows.append(r)
 json.dump(rows,open('d12rows.json','w'),ensure_ascii=False)
 print(len(rows), sorted(set(r['product_type'] for r in rows)))
