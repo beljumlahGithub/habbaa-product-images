@@ -11,14 +11,14 @@ FAM['d12-cuttersB']=F('CUTTER18-12',['قطاعات ورق','12 قطعة بالع
   'لكل مهمة قص',[('CUTTER18-12',3,'فتح الكراتين'),('CUTTER9-12',3,'أعمال يدوية'),('CUTTER9-12',4,'على المكتب'),('CUTTER18-12',4,'في المستودع')],
   'CUTTER18-12','قطاعات HABBAA',[('12 قطاعة','ألوان متنوعة في كل عبوة'),('منزلق سهل','يتقدم ويرجع بسهولة'),('حافة جديدة','بفصل جزء صغير'),('مقاسان','9 مم و18 مم')],
   ['قطاعات ورق HABBAA لفتح الكراتين','استخدامات قطاعات HABBAA في البيت والمكتب','مميزات قطاعات HABBAA 12 قطعة'],
-  {"hero":{"head":["Utility Knives","12 per Pack"],"sub":["Snap off a segment for a fresh edge","small 9 mm and large 18 mm"]},"uses":{"title":"For Every Cutting Job","labels":["Opening Cartons","Crafts","At the Office","In the Warehouse"]},
-   "feat":{"type":"list","title":"HABBAA Utility Knives","feats":[["12 Knives","Assorted colours in every pack"],["Slider Blade","Slides out and back easily"],["Fresh Edge","Snap off a segment"],["Two Sizes","9 mm and 18 mm"]]}})
-FAM['d12-knives']=F('KNIFESET5',['أدوات تقطيع','لمطبخ مرتب'],['سكاكين وألواح تقطيع وأطقم كاملة','للاستخدام اليومي في البيت'],
-  'اختر ما يناسب مطبخك',[('KITSET6-PNK',2,'طقم مع لوح'),('TABLEKNIFE12-RED',2,'سكاكين مائدة'),('PARING6',2,'سكاكين فواكه'),('SERVE3',2,'طقم بامبو')],
-  'KNIFESET5','طقم سكاكين 5 قطع',[('سكين طبخ','للحم والخضار'),('سكين صغيرة','للتقشير والفواكه'),('مقص وفتاحة','للمطبخ اليومي'),('مسن','يحافظ على حدة النصل')],
-  ['أدوات تقطيع HABBAA في مطبخ منزلي','أطقم السكاكين وألواح التقطيع من HABBAA','مميزات طقم سكاكين HABBAA 5 قطع'],
-  {"hero":{"head":["Cutting Tools","for a Tidy Kitchen"],"sub":["Knives, cutting boards and complete sets","for everyday home cooking"]},"uses":{"title":"Pick What Suits Your Kitchen","labels":["Set with Board","Table Knives","Paring Knives","Bamboo Set"]},
-   "feat":{"type":"list","title":"5 Piece Knife Set","feats":[["Chef Knife","For meat and vegetables"],["Paring Knife","For peeling and fruit"],["Scissors and Opener","For daily kitchen jobs"],["Sharpening Steel","Keeps blades sharp"]]}})
+  {"hero":{"head":["Utility Cutters","12 per Pack"],"sub":["Snap off a segment for a fresh edge","small 9 mm and large 18 mm"]},"uses":{"title":"For Every Cutting Job","labels":["Opening Cartons","Crafts","At the Office","In the Warehouse"]},
+   "feat":{"type":"list","title":"HABBAA Utility Cutters","feats":[["12 Cutters","Assorted colours in every pack"],["Easy Slider","Slides out and back easily"],["Fresh Edge","Snap off a segment"],["Two Sizes","9 mm and 18 mm"]]}})
+FAM['d12-knivesB']=F('KNIFESET5',['أدوات تقطيع','لمطبخ مرتب'],['ألواح تقطيع وأطقم مطبخ كاملة','للاستخدام اليومي في البيت'],
+  'اختر ما يناسب مطبخك',[('KITSET6-PNK',2,'طقم مع لوح'),('TABLEKNIFE12-RED',2,'أدوات المائدة'),('PARING6',2,'تقطيع الفواكه'),('SERVE3',2,'طقم بامبو')],
+  'KNIFESET5','طقم مطبخ 5 قطع',[('أداة كبيرة','للحم والخضار'),('أداة صغيرة','للتقشير والفواكه'),('مقص وفتاحة','للمطبخ اليومي'),('مسن','يحافظ على الحدة')],
+  ['أدوات تقطيع HABBAA في مطبخ منزلي','أطقم المطبخ وألواح التقطيع من HABBAA','مميزات طقم مطبخ HABBAA 5 قطع'],
+  {"hero":{"head":["Cutting Tools","for a Tidy Kitchen"],"sub":["Cutting boards and complete kitchen sets","for everyday home cooking"]},"uses":{"title":"Pick What Suits Your Kitchen","labels":["Set with Board","Table Set","Fruit Prep","Bamboo Set"]},
+   "feat":{"type":"list","title":"5 Piece Kitchen Set","feats":[["Large Tool","For meat and vegetables"],["Small Tool","For peeling and fruit"],["Scissors and Opener","For daily kitchen jobs"],["Sharpening Steel","Keeps the edge"]]}})
 FAM['d12-peelers']=F('CRINKLE2-GRN',['مقشرات ومبشرات','تحضير أسرع'],['أدوات تقشير وبشر وتقطيع','بلاستيك ملون أو ستانلس ستيل'],
   'تحضير الخضار بسهولة',[('YPEELER6',2,'مقشرات ملونة'),('FLATGRATER',2,'مبشرة مسطحة'),('PEELOPEN2',2,'مقشرة وفتاحة'),('PARINGSET3-PNK',2,'طقم 3 قطع')],
   'CRINKLE2-GRN','قطاعة متعرجة ومقشرة',[('قطاعة متعرجة','شرائح بطاطس مموجة'),('مقشرة Y','تقشير سريع'),('مقابض مريحة','بلاستيك أخضر'),('سهلة التنظيف','تغسل وتنشف')],
@@ -45,10 +45,10 @@ FAM['d12-bath']=F('SOAPBOX3',['مستلزمات الحمام','والسفر'],['
    "feat":{"type":"list","title":"Soap Boxes with Lids","feats":[["3 Boxes","Peach, mint and yellow"],["Closing Lid","For bag and travel"],["Embossed Lid","Flowers and stars"],["Easy to Clean","Rinse with water"]]}})
 FAM['d12-hair']=F('HAIRSCISSORS3',['مقص شعر','للبيت والصالون'],['مقص قص ومقص تخفيف ومشط','لقص الشعر وترتيب الأطراف'],
   'قص سهل في البيت',[('HAIRSCISSORS3',2,'قص الأطفال'),('HAIRSCISSORS3',3,'تخفيف الشعر'),('HAIRSCISSORS3',4,'على التسريحة'),('HAIRSCISSORS3',5,'تهذيب الغرة')],
-  'HAIRSCISSORS3','طقم مقص شعر',[('مقص قص','نصل ستانلس ستيل'),('مقص تخفيف','بأسنان لترتيب الأطراف'),('مشط','لتقسيم الشعر'),('للبيت والصالون','للكبار والأطفال')],
+  'HAIRSCISSORS3','طقم مقص شعر',[('مقص قص','ستانلس ستيل'),('مقص تخفيف','بأسنان لترتيب الأطراف'),('مشط','لتقسيم الشعر'),('للبيت والصالون','للكبار والأطفال')],
   ['طقم مقص شعر HABBAA','استخدامات مقص شعر HABBAA','مميزات طقم مقص شعر HABBAA 3 قطع'],
   {"hero":{"head":["Hair Scissors Set","Home and Salon"],"sub":["Cutting scissors, thinning scissors and comb","for haircuts and blending ends"]},"uses":{"title":"Easy Home Haircuts","labels":["Kids Haircut","Thinning","On the Vanity","Fringe Trim"]},
-   "feat":{"type":"list","title":"Hair Scissors Set","feats":[["Cutting Scissors","Stainless blade"],["Thinning Scissors","Toothed for blending"],["Comb","For sectioning"],["Home and Salon","For adults and kids"]]}})
+   "feat":{"type":"list","title":"Hair Scissors Set","feats":[["Cutting Scissors","Stainless steel"],["Thinning Scissors","Toothed for blending"],["Comb","For sectioning"],["Home and Salon","For adults and kids"]]}})
 FAM['d12-frames']=F('FRAME-A4-BLK',['برواز شهادة A4','21 × 29.7 سم'],['واجهة شفافة تحمي الشهادة','يركب طولي أو عرضي'],
   'لشهاداتك وإنجازاتك',[('FRAME-A4-BLK',2,'على الحائط'),('FRAME-A4-GLD',3,'هدية تكريم'),('FRAME-A4-GLD',4,'في المكتب'),('FRAME-A4-BLK',3,'التخرج')],
   'FRAME-A4-BLK','برواز A4',[('مقاس A4','21 × 29.7 سم'),('واجهة شفافة','تحمي من الغبار'),('طولي أو عرضي','بالاتجاهين'),('لونان','أسود وذهبي')],
