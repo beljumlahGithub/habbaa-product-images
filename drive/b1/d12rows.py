@@ -12,6 +12,7 @@ NPC={'CUTTER9-12':12,'CUTTER18-12':12,'KITSET6':6,'PARING6':6,'TABLEKNIFE12':12,
 U='https://raw.githubusercontent.com/beljumlahGithub/habbaa-product-images/main/drive/b1/ai/'
 rows=[]
 for sku,v in D.items():
+    if sku=='HB-D12-PONCHO-KID': continue
     pt=OVR.get(sku) or PT.get(v['pt'],v['pt'])
     node=KN.get(sku) or NODE[pt]
     n=1
