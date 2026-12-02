@@ -36,3 +36,14 @@ Images (2000x2000 q92, save to drive/b1/ai/HB-BEDSET-HOTEL_<n>.jpg):
  _5 folded set on a bench at the foot of a bed / in a linen cupboard.
  _6 detail: pillowcase envelope opening and plain sheet hem, light grey background.
 No people (or hands only), no logos/text, no rainbow motifs. Keep everything consistently pure white. Write nothing else; no git push.
+
+## ROYAL bedding set family (supersedes HB-BEDSET-HOTEL content), king bed 180x200, all white
+Pieces (facts from supplier invoice): duvet cover 240x260 cm, 260 thread count, either PLAIN white or white-on-white SATIN STRIPE; fitted sheet PLAIN white 180x200 with 35 cm elastic pocket; pillowcases PLAIN white 58x86 cm with 15 cm envelope flap; mattress protector white 180x200 (fitted elastic skirt); duvet insert (plain white quilted duvet/comforter filling, no pattern).
+Children (save 2000x2000 q92 to drive/b1/ai/<SKU>_<n>.jpg):
+- HB-ROYAL-BASIC-PLN: 1 plain duvet cover + 1 plain fitted sheet + 2 plain pillowcases (4 pieces)
+- HB-ROYAL-BASIC-STR: 1 STRIPED duvet cover + 1 plain fitted sheet + 2 plain pillowcases (4 pieces)
+- HB-ROYAL-MID-PLN: BASIC-PLN pieces + 1 duvet insert + 1 mattress protector (6 pieces)
+- HB-ROYAL-MID-STR: BASIC-STR pieces + 1 duvet insert + 1 mattress protector (6 pieces)
+For each child: _1 MAIN on pure white with exactly those pieces folded and countable (insert shown as a thicker folded quilted white comforter; protector quilted with elastic band); _2 made king bed in elegant bedroom showing that child's duvet cover style (plain or striped), plain fitted sheet visible at turn-down, exactly 2 pillows in plain pillowcases; _3 texture close-up (stripe for STR, smooth percale for PLN); _4 fitted sheet corner with elastic pocket on a deep mattress; _5 for BASIC: pillowcase envelope flap detail; for MID: protector on mattress with water beads; _6 folded set on a bench at foot of bed.
+Reuse the same scene for both tiers of the same style when the pieces shown match (e.g. _2,_3,_4 can be shared between BASIC and MID of the same style). Existing HB-BEDSET-HOTEL_3 (stripe close-up) and _4 (protector) may be reused if they fit.
+No people, no text/logos, white only.
