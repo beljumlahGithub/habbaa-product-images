@@ -1,0 +1,33 @@
+name: drive-fetch
+on:
+  push:
+    paths: ['drive/*/ids.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for d in drive/*/; do
+            [ -f "$d/ids.txt" ] || continue
+            mkdir -p "$d/src"
+            n=0
+            while read id; do
+              [ -z "$id" ] && continue
+              n=$((n+1)); out="$d/src/$(printf %02d $n)_$id.jpg"
+              [ -f "$out" ] && continue
+              curl -sSfL "https://drive.usercontent.google.com/download?id=$id&export=download&confirm=t" -o /tmp/x.jpg || { echo "fail $id"; continue; }
+              file /tmp/x.jpg
+              convert /tmp/x.jpg -auto-orient -resize '2000x2000>' -quality 88 "$out" || echo "conv fail $id"
+            done < "$d/ids.txt"
+            ls -la "$d/src"
+          done
+      - run: |
+          git config user.name "store-bot"
+          git config user.email "store-bot@users.noreply.github.com"
+          git add drive
+          git commit -m "drive: fetch product photos" || echo nothing
+          git push
