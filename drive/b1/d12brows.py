@@ -53,6 +53,7 @@ for sku,v in D.items():
           'age_range_description':'طفل' if kid else 'بالغ','apparel_size#1.size':'مقاس واحد','apparel_size#1.size_class':'Alpha','apparel_size#1.size_system':'UAE/KSA',
           'apparel_size#1.body_type':'منتظم','apparel_size#1.height_type':'منتظم','weave_type':'مستو','closure#1.type':'سحب','outer#1.material':'فينيل'})
     if pt in ('WHISK_UTENSIL','FORK','DRINKING_STRAW','BAKING_PAPER'): r['care_instructions']='غسيل يدوي'
+    if pt=='BAKING_PAPER': r['item_form']='ورقة'
     if pt=='DRINKING_CUP':
         r['care_instructions']='غسيل يدوي فقط'; r['capacity']=100; r['capacity#1.unit']='مليلترات'
     if pt in ('DRINKING_CUP','CAKE_TOPPER'): setdims('item_width_height',('width','height'),(W,L))
