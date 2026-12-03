@@ -66,7 +66,7 @@ for sku,v in D.items():
         r['power_plug_type']='بدون قابس'; r['accepted_voltage_frequency']='من 220 إلى 240 فولت و60 هرتز'
     if pt=='SCREWDRIVER': r['head#1.style']='فيليبس'
     if pt=='HOME_FURNITURE_AND_DECOR': r['is_assembly_required']='لا'
-    if pt=='TOWEL': r['fabric_type']='مايكروفايبر'; setdims('item_length_width',('length','width'),(L,W))
+    if pt=='TOWEL': r['fabric_type']=v['mat']; setdims('item_length_width',('length','width'),(L,W))
     rows.append(r)
 OLD={'UTILITY_KNIFE','CUTTING_BOARD','BLADED_FOOD_PEELER','FOOD_GRATER','FOOD_STRAINER','SPOON','SKEWER','BAKING_PAN','SOAP_DISH','TOILET_SEAT','CLEANING_BRUSH','BATHING_SPONGE','PICTURE_FRAME','BOOK_DOCUMENT_STAND','COAT','CANDLE','KITCHEN_KNIFE','SCISSORS'}
 json.dump([r for r in rows if r['product_type'] in OLD],open('d12c_old.json','w'),ensure_ascii=False)
