@@ -28,17 +28,17 @@ FAM['d13-tools']=F('DUSTER',2,['أدوات يومية','للبيت والمطب�
 
 FAM['d13-personal']=F('SHOWERCAP',2,['أغراضك الشخصية','كل يوم'],['أمشاط وربطات وطواقي وشبشب للبيت','للبيت والسفر'],
   'روتينك اليومي',[('COMB-WOOD',2,'تسريح الشعر'),('HAIRTIE',2,'ربط الشعر'),('SHOWERCAP',3,'الاستحمام'),('SLIPPERS-EMOJI',2,'غرفة النوم')],
-  'SHOWERCAP','طواقي استحمام',[('أكثر من مرة','تغسل وتستعمل'),('حافة مطاطية','تثبت على الرأس'),('ألوان','وردي وبنفسجي وأزرق'),('للبيت والسفر','خفيفة وتنطوي')],
+  'SHOWERCAP','طواقي استحمام',[('خفيفة جداً','سهلة الحمل'),('حافة مطاطية','تثبت على الرأس'),('ألوان','وردي وبنفسجي وأزرق'),('للبيت والسفر','خفيفة وتنطوي')],
   ['طاقية استحمام HABBAA في الحمام','استخدامات منتجات HABBAA الشخصية','مميزات طواقي استحمام HABBAA'],
-  E(["Your Personal Items","Every Day"],["Combs, hair ties, caps and house slippers","for home and travel"],"Your Daily Routine",["Combing","Hair Ties","Shower","Bedroom"],"Shower Caps",[["Reusable","Wash and use again"],["Elastic Edge","Stays on the head"],["Colours","Pink, purple and blue"],["Home and Travel","Light and foldable"]]),
+  E(["Your Personal Items","Every Day"],["Combs, hair ties, caps and house slippers","for home and travel"],"Your Daily Routine",["Combing","Hair Ties","Shower","Bedroom"],"Shower Caps",[["Very Light","Easy to carry"],["Elastic Edge","Stays on the head"],["Colours","Pink, purple and blue"],["Home and Travel","Light and foldable"]]),
   ['COMB-WOOD','CUTICLE','FLOSS6','HAIRNET','SHOWERCAP','HAIRTIE','SLIPPERS-EMOJI'],
   ['HABBAA shower cap hanging in a bathroom','HABBAA personal items in use','HABBAA shower caps features'])
 
 FAM['d13-party']=F('PARTYHAT',2,['زينة الحفلات','لامعة وملونة'],['قبعات وزينة لامعة وأعواد كيك وظروف','لأعياد الميلاد والنجاح'],
   'جهز حفلتك',[('PARTYHAT',3,'القبعات'),('GARLAND-BLU',2,'الجدار'),('CAKEPICKS',2,'الكيك'),('ENVELOPES',2,'الدعوات')],
-  'PARTYHAT','قبعات حفلات',[('4 قبعات','ألوان لامعة'),('ورق هولوغرام','بنقوش لامعة'),('حافة شراشيب','ملونة'),('تنبيه','ليست لأقل من 3 سنوات')],
+  'PARTYHAT','قبعات حفلات',[('قبعات ملونة','ألوان لامعة مختلفة'),('ورق هولوغرام','بنقوش لامعة'),('حافة شراشيب','ملونة'),('تنبيه','ليست لأقل من 3 سنوات')],
   ['قبعات حفلات HABBAA على طاولة عيد ميلاد','استخدامات زينة حفلات HABBAA','مميزات قبعات حفلات HABBAA'],
-  E(["Party Decorations","Shiny and Colourful"],["Hats, tinsel, cake picks and envelopes","for birthdays and graduations"],"Get Your Party Ready",["Hats","Wall","Cake","Invitations"],"Party Hats",[["4 Hats","Shiny colours"],["Holographic Paper","Shiny patterns"],["Tinsel Trim","Colourful"],["Caution","Not for under 3 years"]]),
+  E(["Party Decorations","Shiny and Colourful"],["Hats, tinsel, cake picks and envelopes","for birthdays and graduations"],"Get Your Party Ready",["Hats","Wall","Cake","Invitations"],"Party Hats",[["Colourful Hats","Different shiny colours"],["Holographic Paper","Shiny patterns"],["Tinsel Trim","Colourful"],["Caution","Not for under 3 years"]]),
   ['PARTYHAT','GARLAND-BLU','GARLAND-GRN','GARLAND-HEART','CAKEPICKS','ENVELOPES'],
   ['HABBAA party hats on a birthday table','HABBAA party decorations in use','HABBAA party hats features'])
 
